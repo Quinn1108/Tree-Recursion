@@ -1,0 +1,38 @@
+How many leaves the tree have? (expected: 1) 1
+How many nodes at level 0? (expected: 1) 1
+Nodes with no siblings (expected: []): []
+How many leaves the tree have? (expected: 3) 3
+How many nodes at level 1? (expected: 2) 2
+How many nodes at level 0? (expected: 1) 1
+How many nodes at level 3? (expected: 0) 0
+Nodes with no siblings (expected: [18]): [18]
+Nodes with no siblings (expected: []): []
+How many leaves the tree have? (expected: 4) 4
+How many nodes at level 1? (expected: 2) 2
+How many nodes at level 0? (expected: 1) 1
+How many nodes at level 3? (expected: 0) 0
+How many leaves the left-only tree have? (expected: 1) 1
+How many nodes at level 2  in left-only tree? (expected: 1) 1
+Nodes with no siblings in left-only tree (expected: [15, 10, 5]): [15, 10, 5]
+How many leaves the right-only tree have? (expected: 1) 1
+How many nodes at level 2  in right-only tree? (expected: 1) 1
+Nodes with no siblings in right-only tree (expected: [35, 40, 45]): [35, 40, 45]
+How many leaves the mixed tree have? (expected: 2) 2
+How many nodes at level 1  in mixed tree? (expected: 2) 2
+Nodes with no siblings in mixed tree (expected: [47, 53]): [47, 53]
+Is valid BST helper: (expected: true) true
+Is valid BST: (expected: true) true
+Is valid BST helper: (expected: false) false
+Is valid BST: (expected: false) false
+Is valid BST helper: (expected: true) true
+Is valid BST with duplicates: (expected: true) true
+Is valid BST helper: (expected: true) true
+Is valid BST with negative numbers: (expected: true) true
+Is valid BST helper: (expected: false) false
+Is valid BST with violation in right subtree: (expected: false) false
+Is valid BST helper: (expected: true) true
+Is valid right-skewed BST: (expected: true) true
+Is valid BST helper: (expected: true) true
+Is valid left-skewed BST: (expected: true) true
+Is valid BST helper: (expected: true) true
+Is valid single-node BST: (expected: true) true

@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=BSTNode
+comment0.text=\n\ BSTNode\n\n\ @author\ Linda\ Su\n\ @version\ 2025.11.28\n
+comment1.params=element
+comment1.target=BSTNode(java.lang.Comparable)
+comment2.params=item
+comment2.target=void\ add(java.lang.Comparable)
+comment3.params=target
+comment3.target=BSTNode\ find(java.lang.Comparable)
+comment4.params=
+comment4.target=boolean\ isValid()
+comment4.text=\n\ return\ true\ if\ the\ tree\ is\ a\ valid\ binary\ search\ tree.\n\ \n\ @return\ true\ if\ the\ tree\ is\ a\ valid\ binary\ search\ tree.\n
+comment5.params=node\ min\ max
+comment5.target=boolean\ isValidHelper(BTNode,\ java.lang.Comparable,\ java.lang.Comparable)
+comment5.text=\n\ return\ true\ if\ the\ tree\ is\ a\ valid\ binary\ search\ tree.\n\ \n\ @return\ true\ if\ the\ tree\ is\ a\ valid\ binary\ search\ tree.\n
+numComments=6
